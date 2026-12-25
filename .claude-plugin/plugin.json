@@ -1,0 +1,29 @@
+{
+  "name": "makebox-competitor-shop-tracker",
+  "displayName": "Competitor Shop Tracker for Etsy",
+  "version": "0.1.0",
+  "description": "Track competitor shops on Etsy: save shops to follow, see their public sales, reviews and listing counts, look at their most viewed listings, and find tags your own listing does not use yet.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "repository": "https://github.com/russol07/makebox-competitor-shop-tracker-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://makebox.ai/privacy",
+  "termsOfServiceUrl": "https://makebox.ai/terms",
+  "supportUrl": "https://makebox.ai/contact",
+  "keywords": [
+    "etsy competitor analysis",
+    "etsy shop tracker",
+    "etsy competitor tracker",
+    "etsy shop analyzer",
+    "follow etsy shop",
+    "etsy competitors",
+    "etsy tags",
+    "etsy market research",
+    "makebox"
+  ]
+}
